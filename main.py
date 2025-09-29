@@ -5,6 +5,11 @@ from pygame import mixer
 pygame.init()
 pygame.mixer.set_num_channels(50)
 
+WIDTH, HEIGHT = 800, 600
+SCREEN = pygame.display.set_mode((WIDTH, HEIGHT))
+pygame.display.set_caption("Piano Game - Tela Inicial")
+
+
 font = pygame.font.Font('assets/Terserah.ttf', 48)
 medium_font = pygame.font.Font('assets/Terserah.ttf', 28)
 small_font = pygame.font.Font('assets/Terserah.ttf', 16)
