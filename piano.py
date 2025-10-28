@@ -20,7 +20,7 @@ while done == False:
     for msg in inport.iter_pending():
         n = msg.note
         x=(n-47)*10
-        if msg.velocity)0:
+        if msg.velocity0:
            note_list.append([x, 0])
         else:
            note_list_off.append([x, 0])
